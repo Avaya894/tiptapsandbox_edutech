@@ -1,0 +1,3776 @@
+[
+  {
+    "chapter_id": "502f9909-4052-46b7-ae7c-748484c756c7",
+    "topic_id": "08149474-3074-4fd5-ad4e-7dc8b1c8ca6e",
+    "chapter_name": "Me and My Family",
+    "content": {
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 2,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Me and My Family"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Time Allocation"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "60 minutes (1 period)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Learning Outcomes"
+            }
+          ]
+        },
+        {
+          "type": "orderedList",
+          "attrs": {
+            "type": null,
+            "start": 1
+          },
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Greet orally using 'Good morning/afternoon'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Identify similar and different pictures."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Hold a pencil correctly and gain control over it."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Sing and enjoy the chant 'Johny, Johny Yes Papa'."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Key Concepts/Skills"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Vocabulary: good morning, father, mother, puppy"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Listening: Listening to the pronunciation of words"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Speaking: Practicing greetings"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Pre-writing: Coloring pictures for hand-eye coordination"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Phonological awareness: Imitating words"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Materials/Resources"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Textbook: Lesson 1 (Page 1-2)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Crayons"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Song chart for 'Johny, Johny Yes Papa'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Sample outline picture of an apple"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Prior Knowledge/Warm-up"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students may already know how to greet in their mother tongue. Begin by asking them how they greet their parents or friends in the morning."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teaching Procedure"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "A. Introduction (I Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Engage students by greeting them with 'Good morning/afternoon class' and encouraging them to respond."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Teacher greets the class and models the response."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Ask students to practice greeting each other in pairs."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Show the picture in the textbook and ask, 'What do you see in the picture?'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "B. Guided Practice (We Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Guide students to identify similar and different pictures in the textbook and practice greetings."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Ask students to point to similar pictures in each row."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Discuss the differences in the pictures."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Practice the chant 'Johny, Johny Yes Papa' with actions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "C. Independent Practice (You Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students will color the picture of an apple in their textbook and practice the chant in pairs."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Color the apple picture using crayons."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Practice the chant in pairs, taking turns to play the roles of 'Papa' and 'Johny'."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teacher Talk Examples"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'Good morning class! How are you today?'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'Can you find the pictures that look the same? Point to them.'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'Let's sing the chant together. Repeat after me.'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Expected Student Responses"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students respond with 'Good morning teacher!'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students point to similar pictures and explain their choices."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students sing the chant and perform actions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Classroom Management"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Whole class for greetings and chant practice."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Pair work for role-playing the chant."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Individual work for coloring activity."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Differentiation Strategies"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Provide additional support to struggling learners by modeling the chant multiple times."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Encourage advanced learners to create their own greetings or add actions to the chant."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Assessment"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Ongoing Checks"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Observe students' participation in greeting activities."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Monitor their ability to identify similar pictures."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Check their pencil grip and coloring technique."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Exit Task"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students will perform the chant 'Johny, Johny Yes Papa' in pairs."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Checklist/Rubric"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Correctly greets using 'Good morning/afternoon'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Identifies similar pictures accurately."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Colors within the lines of the picture."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Recites the chant with correct pronunciation and actions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Homework/Home-Link Activity"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Practice the chant 'Johny, Johny Yes Papa' with a family member."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teacher Reflection Notes"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Did students actively participate in the greeting activity?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Were students able to identify similar pictures easily?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Did the chant engage all students effectively?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chapter_id": "e1caff79-b77e-4354-b106-fa9483b53639",
+    "topic_id": "36337cfe-fb27-4cac-9d5c-c20a47ec407b",
+    "chapter_name": "Alphabet",
+    "content": {
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 2,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Alphabet"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Time Allocation"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "60 minutes (1 period)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Learning Outcomes"
+            }
+          ]
+        },
+        {
+          "type": "orderedList",
+          "attrs": {
+            "type": null,
+            "start": 1
+          },
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Recognize and read the letters 'A', 'B', and 'C'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Sing and enjoy the phonics song 'C is for cat k k cat'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Say words that begin with the letter 'C'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Trace and write the letters 'C' and 'c'."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Key Concepts/Skills"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Vocabulary: cat, cock, cap, cup, car"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Phonics: Listening and reciting rhymes with the letter 'C'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Writing: Tracing and writing the letters 'C' and 'c'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Phonological awareness: Identifying words beginning with 'C'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Materials/Resources"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Textbook: Lesson 20 (Page 40-41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Pictures: cup, cap, cat"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Word cards: cup, cap, cat (highlighting the initial letter 'C')"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Phonics song: 'C is for cat k k cat' (YouTube link: https://www.youtube.com/watch?v=BELlZKpi1Zs)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Prior Knowledge/Warm-up"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students may already recognize some letters of the alphabet. Begin by asking them to name any letters they know."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teaching Procedure"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "A. Introduction (I Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Introduce the letter 'C' by showing pictures and word cards."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Show pictures of a cup, cap, and cat, and ask students to name them."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Display the word cards and highlight the letter 'C'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Sing the phonics song 'C is for cat k k cat' and ask students to listen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "B. Guided Practice (We Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Guide students to trace and write the letter 'C' and identify words beginning with 'C'."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Model how to trace and write the letter 'C' on the board."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Ask students to practice tracing the letter in their textbooks."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Play a game where students identify objects in the classroom that start with 'C'."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "C. Independent Practice (You Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students will write the letter 'C' and color pictures of objects starting with 'C'."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Write the letter 'C' multiple times in their exercise books."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Color the pictures of a cup, cap, and cat in their textbooks."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teacher Talk Examples"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'This is the letter C. Can you say C?'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'What is this picture? Yes, it's a cat. Cat starts with C.'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'Let's sing the song together: C is for cat k k cat.'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Expected Student Responses"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students say 'C' after the teacher."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students identify the pictures and say their names."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students sing the phonics song and trace the letter 'C'."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Classroom Management"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Whole class for singing the phonics song."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Individual work for tracing and writing the letter."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Group work for identifying objects starting with 'C'."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Differentiation Strategies"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Provide additional tracing sheets for struggling learners."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Challenge advanced learners to write words starting with 'C'."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Assessment"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Ongoing Checks"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Observe students' participation in the phonics song."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Monitor their tracing and writing of the letter 'C'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Check their ability to identify words starting with 'C'."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Exit Task"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students will write the letter 'C' and name one object starting with 'C'."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Checklist/Rubric"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Correctly traces and writes the letter 'C'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Identifies at least one word starting with 'C'."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Participates actively in the phonics song."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Homework/Home-Link Activity"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Practice writing the letter 'C' and find three objects at home that start with 'C'."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teacher Reflection Notes"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Did students enjoy the phonics song?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Were students able to trace and write the letter 'C' correctly?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Did the activity of identifying objects starting with 'C' engage all students?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chapter_id": "b8fe8aa6-52e8-4b3d-8d2d-f909f3c36a29",
+    "topic_id": "c2163a70-4197-49ab-a157-2c27cae91216",
+    "chapter_name": "My Daily Life",
+    "content": {
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 2,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "My Daily Life"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Time Allocation"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "60 minutes (1 period)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Learning Outcomes"
+            }
+          ]
+        },
+        {
+          "type": "orderedList",
+          "attrs": {
+            "type": null,
+            "start": 1
+          },
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Listen to action words and act them out."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Talk using action words."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Understand and write action verbs with correct spelling."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Read a short text and answer questions orally."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Key Concepts/Skills"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Vocabulary: come, go, wash, eat, drink, clean, cut, comb, brush, see"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Listening: Listening to action words and acting them out"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Speaking: Expressing with action verbs"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Writing: Writing action verbs with correct spelling"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Materials/Resources"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Textbook: Lesson 75 (Page 153-154)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Pictures: rabbit, mirror, brush, sink"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Sentence cards: 'Wash your face', 'Brush your teeth', etc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Word cards: wash, brush, comb, cut"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Prior Knowledge/Warm-up"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students may already know some action words in their mother tongue. Begin by asking them to act out common actions like 'jump' or 'run'."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teaching Procedure"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "A. Introduction (I Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Introduce action words by showing pictures and acting them out."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Show pictures of a rabbit, mirror, brush, and sink, and ask students to name them."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Act out actions like brushing teeth and washing face, and ask students to guess the action."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Write action words on the board and read them aloud."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "B. Guided Practice (We Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Guide students to practice action words through repetition and role-play."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Read sentences like 'Wash your face' and ask students to repeat and act them out."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Pair students to take turns saying and acting out action words."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Play a game where students act out an action, and others guess the word."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "C. Independent Practice (You Do)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students will write action words and complete sentences in their textbooks."
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Write action words like 'wash', 'brush', and 'comb' in their exercise books."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Complete sentences in the textbook using the correct action words."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teacher Talk Examples"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'What is the rabbit doing? Yes, it is brushing its teeth.'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'Can you act out washing your face? Great job!'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "'Let's write the word 'brush' together. B-R-U-S-H.'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Expected Student Responses"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students guess the actions shown in the pictures."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students act out actions like brushing teeth and washing face."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Students write action words and complete sentences."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Classroom Management"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Whole class for acting out actions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Pair work for role-playing action words."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Individual work for writing tasks."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Differentiation Strategies"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Provide additional practice for struggling learners by modeling actions multiple times."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Challenge advanced learners to create sentences using action words."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Assessment"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Ongoing Checks"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Observe students' participation in acting out actions."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Monitor their pronunciation of action words."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Check their written sentences for correct spelling."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Exit Task"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Students will write three action words and act out one of them."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 4,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Checklist/Rubric"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Correctly writes three action words."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Acts out one action word accurately."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Participates actively in role-play activities."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Homework/Home-Link Activity"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Write three sentences using action words and practice acting them out at home."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "id": null,
+            "level": 3,
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Teacher Reflection Notes"
+            }
+          ]
+        },
+        {
+          "type": "bulletList",
+          "content": [
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Did students enjoy acting out the actions?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Were students able to write action words correctly?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "listItem",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": "left",
+                    "class": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Did the role-play activity engage all students?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left",
+            "class": null
+          }
+        }
+      ]
+    }
+  }
+]
